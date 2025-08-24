@@ -1,43 +1,83 @@
-**Bienvenido a la documentación de mi proyecto**
+<h1 align="center">🎁 Bienvenido a la documentación de mi proyecto</h1>
 
-En esta oportunidad voy a mostrar el funcionamiento de mi página de
-amigo secreto.
+<p align="center">
+  En esta oportunidad te mostraré el funcionamiento de mi página de <b>Amigo Secreto</b>.  
+  <br>
+  👉 Puedes verla en acción aquí:  
+  <a href="https://josma18.github.io/amigo-secreto/" target="_blank">🌐 Ir al Proyecto</a>
+</p>
 
-**Primer Paso:**
+<hr/>
 
-Ingresamos a la URL del proyecto:  
-[https://josma18.github.io/amigo-secreto/](https://josma18.github.io/amigo-secreto/)
+<h2>📌 Primer Paso: Ingresar al proyecto</h2>
 
-![](media/image1.png)
+<p>Ingresamos a la URL del proyecto:</p>
 
-Podemos apreciar la parte visual de la página:
+<p align="center">
+  <img src="docs/screenshots/imagen1.png" alt="Inicio del proyecto" width="600"/>
+</p>
 
-![](media/image2.png)
+<p>Podemos apreciar la parte visual de la página:</p>
 
-**Segundo Paso:**
+<p align="center">
+  <img src="docs/screenshots/imagen2.png" alt="Vista inicial" width="600"/>
+</p>
 
-El usuario procederá a:
+---
 
-1. Ingresar el nombre de sus amigos uno por uno.  
-2. Presionar en el botón **AÑADIR**.
+<h2>📌 Segundo Paso: Añadir amigos</h2>
 
-![](media/image3.png)
+<ol>
+  <li>
+    📝 <b>Ingresar el nombre de sus amigos uno por uno:</b><br><br>
+    <img src="docs/screenshots/imagen3.png" alt="Ingresar nombre" width="500"/>
+  </li>
+  <br>
+  <li>
+    ➕ <b>Presionar el botón <code>AÑADIR</code>.</b><br>
+    A medida que ingreses más nombres, se mostrará la lista:<br><br>
+    <img src="docs/screenshots/imagen4.png" alt="Lista de amigos" width="500"/>
+  </li>
+</ol>
 
-***NOTA:***  
-Si intentas presionar el botón **añadir** sin haber ingresado un
-nombre, aparecerá un mensaje de alerta que te solicitará que ingreses
-uno para continuar.
+<blockquote>
+⚠️ <b>Nota Importante:</b><br>
+Si intentas presionar el botón <b>AÑADIR</b> sin ingresar un nombre, aparecerá un mensaje de alerta solicitándote escribir uno para continuar.
+</blockquote>
 
-![](media/image4.png)
+<p align="center">
+  <img src="docs/screenshots/imagen5.png" alt="Alerta" width="400"/>
+</p>
 
-**Tercer Paso:**
+---
 
-Una vez el usuario ingresara los nombres de sus amigos, solo queda
-presionar en el botón **"Sortear Amigo"**, para que escoja al azar de toda
-la lista el amigo secreto.
+<h2>📌 Tercer Paso: Sortear al amigo secreto 🎲</h2>
 
-![](media/image5.png)
+<p>
+Una vez agregados todos los nombres en la lista, solo queda presionar el botón
+<b>"Sortear Amigo"</b>. El sistema elegirá al azar al amigo secreto:
+</p>
 
-Y así se termina escogiendo a un amigo secreto.
+<p align="center">
+  <img src="docs/screenshots/imagen6.png" alt="Sortear amigo" width="500"/>
+</p>
 
-![](media/image6.png)
+<p align="center">
+  🎉 ¡Y así se escoge automáticamente al amigo secreto!  
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/imagen7.png" alt="Resultado final" width="500"/>
+</p>
+
+---
+
+<h2>✅ Conclusión</h2>
+
+<ul>
+  <li>Registrar participantes 👥</li>
+  <li>Validar datos ingresados ✅</li>
+  <li>Realizar un sorteo al azar 🎲</li>
+</ul>
+
+---
